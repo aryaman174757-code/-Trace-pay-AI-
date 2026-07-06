@@ -1,0 +1,6 @@
+{
+  "name": "TracePay AI",
+  "description": "AI-Powered Digital Transaction Tracking & Fraud Prevention System with packetized tracing, live transaction visualization, and blockchain integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
